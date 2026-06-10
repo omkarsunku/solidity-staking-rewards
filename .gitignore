@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Hardhat
+artifacts/
+cache/
+typechain-types/
+
+# Foundry
+out/
+broadcast/
+
+# Environment / secrets — NEVER commit private keys or RPC URLs
+.env
+.env.*
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
